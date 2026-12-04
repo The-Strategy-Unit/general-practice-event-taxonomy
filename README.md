@@ -1,4 +1,4 @@
-# General Practice Event Taxonomy
+# Development and initial application of the General Practice Patient-Related Event Taxonomy (GP-PRET): a retrospective analysis of routinely collected data in England
 
 This repository contains codelists and flowcharts related to:
 
